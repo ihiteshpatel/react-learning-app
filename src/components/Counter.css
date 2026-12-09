@@ -1,0 +1,73 @@
+.counter {
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e5e7eb;
+    margin-bottom: 30px;
+}
+
+.counter h2:first-child {
+    color: #004587;
+    font-size: 24px;
+    margin: 0 0 20px;
+}
+
+.counter h2:nth-child(2) {
+    font-size: 42px;
+    color: #333333;
+    margin: 20px 0 25px;
+}
+
+.counter button {
+    padding: 10px 18px;
+    margin: 5px;
+    border: none;
+    border-radius: 6px;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.counter button:nth-of-type(1) {
+    background-color: #004587;
+}
+
+.counter button:nth-of-type(1):hover {
+    background-color: #003366;
+}
+
+.counter button:nth-of-type(2) {
+    background-color: #f5600c;
+}
+
+.counter button:nth-of-type(2):hover {
+    background-color: #d94c00;
+}
+
+.counter button:nth-of-type(3) {
+    background-color: #6c757d;
+}
+
+.counter button:nth-of-type(3):hover {
+    background-color: #545b62;
+}
+
+@media (max-width: 480px) {
+    .counter {
+        margin: 25px 15px;
+        padding: 20px;
+    }
+
+    .counter h2:nth-child(2) {
+        font-size: 36px;
+    }
+
+    .counter button {
+        padding: 9px 13px;
+        font-size: 14px;
+    }
+}
