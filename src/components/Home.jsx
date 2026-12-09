@@ -1,3 +1,6 @@
+import Counter from './Counter';
+import { useState } from 'react';
+
 function Home({ heading, description }) {
 
     return (
@@ -5,6 +8,10 @@ function Home({ heading, description }) {
             <div className='container'>
                 <h2>{heading}</h2>
                 <p>{description}</p>
+
+                <div className='home-components'>
+                    <Counter />
+                </div>
             </div>
         </div>
     );
