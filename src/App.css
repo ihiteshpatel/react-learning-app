@@ -11,6 +11,22 @@
   padding: 20px 0;
 }
 
+.home {
+  text-align: center;
+  padding: 48px 0 96px 0;
+}
+
+.home h2 {
+  color: #004587;
+  margin-bottom: 15px;
+}
+
+.home p {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 25px;
+}
+
 .footer {
   background-color: #004587;
   color: #fff;
