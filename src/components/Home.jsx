@@ -1,7 +1,7 @@
 import Counter from './Counter';
 import Greeting from './Greeting';
 import UserStatus from './UserStatus';
-import { useState } from 'react';
+import UserList from './UserList';
 
 function Home({ heading, description }) {
 
@@ -11,11 +11,11 @@ function Home({ heading, description }) {
                 <h2>{heading}</h2>
                 <p>{description}</p>
                 <UserStatus />
-
                 <div className='home-components'>
                     <Counter />
                     <Greeting />
                 </div>
+                <UserList />
             </div>
         </div>
     );
